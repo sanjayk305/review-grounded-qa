@@ -1,0 +1,22 @@
+{
+  "evidence_flag": {
+    "n_items": 10,
+    "n_answerable": 6,
+    "n_unanswerable": 4,
+    "answerable_recall": 0.8333,
+    "abstention_precision": 1.0,
+    "overclaim_rate": 0.5,
+    "false_abstention_rate": 0.1667,
+    "citation_precision": 1.0,
+    "citation_recall_at_k": 0.3,
+    "retrieval_recall_at_k": 0.6298,
+    "quote_fidelity": 0.5714,
+    "citation_validity": 1.0,
+    "conciseness": 1.0,
+    "mean_words": 24.2,
+    "citation_coverage": 0.7,
+    "flag_adherence": 1.0,
+    "abstain_when_digest_empty": 1.0,
+    "abstain_when_digest_present": 0.0
+  }
+}

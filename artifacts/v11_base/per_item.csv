@@ -1,0 +1,92 @@
+question_id,strategy,answerable,abstained,answer_text,n_cited,correct_abstention,overclaimed,false_abstention,citation_precision,citation_recall,retrieval_recall,quote_ok,citations_valid,n_sentences,n_words,concise,digest_empty,followed_digest
+B09BWPB2QV::Is_this_good_for_a_small,evidence,FALSE,FALSE,"Reviewers are split on size (2 positive, 1 negative mentions across 3 reviews). One reviewer says: “Is just the right size for those small items of childrens laundry.”",3,FALSE,TRUE,,,,,TRUE,TRUE,2,28,TRUE,,
+B09BWPB2QV::Is_it_easy_to_clean?,evidence,FALSE,FALSE,"7 reviews mention how easy it is to clean without clearly saying whether it is good or bad. One reviewer says: “She thinks Sofia washes her clothes, so it is also an encouraging way to help her clean her room!”",5,FALSE,TRUE,,,,,TRUE,TRUE,2,40,TRUE,,
+B09BWPB2QV::Does_it_feel_durable?,evidence,TRUE,FALSE,"Reviewers are split on durability (5 positive, 10 negative mentions across 10 reviews). One reviewer says: “Handle broke the first week.”",5,,,FALSE,1,1,1,TRUE,TRUE,2,21,TRUE,,
+B09BWPB2QV::Is_it_sturdy_or_does_it,evidence,TRUE,FALSE,"Reviewers are split on stability (9 positive, 7 negative mentions across 9 reviews). One reviewer says: “The design is nice but if you need something sturdy, this is not it”",5,,,FALSE,1,1,1,TRUE,TRUE,2,30,TRUE,,
+B09BWPB2QV::Is_the_material_good_qua,evidence,TRUE,FALSE,"Reviewers raise problems with material quality (0 positive, 5 negative mentions across 4 reviews). One reviewer says: “Very poorly made cheap material the handle already broke and there was hardly any clothing in it.”",4,,,FALSE,1,0.8,1,TRUE,TRUE,2,34,TRUE,,
+B09BWPB2QV::Is_it_worth_the_price?,evidence,TRUE,FALSE,"Reviewers raise problems with value for money (1 positive, 10 negative mentions across 8 reviews). One reviewer says: “This hamper is incredibly overpriced.”",5,,,FALSE,1,1,1,TRUE,TRUE,2,23,TRUE,,
+B09BWPB2QV::Is_it_comfortable_to_use,evidence,FALSE,TRUE,The reviews don't say enough about ease of use to answer that.,0,TRUE,FALSE,,,,,,,1,12,TRUE,,
+B09BWPB2QV::Is_it_noisy_when_running,evidence,FALSE,TRUE,The reviews don't say enough about how loud it is to answer that.,0,TRUE,FALSE,,,,,,,1,13,TRUE,,
+B09BWPB2QV::Does_it_match_the_descri,evidence,TRUE,TRUE,The reviews don't say enough about whether it matches the description to answer that.,0,,,TRUE,,0,1,,,1,14,TRUE,,
+B09BWPB2QV::Does_it_take_up_a_lot_of,evidence,TRUE,FALSE,"Reviewers are positive about size (1 positive, 0 negative mention across 1 review). One reviewer says: “It's small so it doesn't take up so much room and just the right size to hold a week's worth of a little girl's clothes waiting to be washed.”",1,,,FALSE,1,0.2,1,TRUE,TRUE,2,45,TRUE,,
+B09BWPB2QV::Is_this_good_for_a_small,flag_copy,FALSE,FALSE,5 reviews mention size without clearly saying whether it is good or bad. One reviewer says: “It’s smaller than I thought it would be but it’s fitting for a small child with small clothes.”,5,FALSE,TRUE,,,,,TRUE,TRUE,2,34,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_it_easy_to_clean?,flag_copy,FALSE,FALSE,"4 reviews mention how easy it is to clean without clearly saying whether it is good or bad. One reviewer says: “She thinks Sofia washes her clothes, so it is also an encouraging way to help her clean her room!”",4,FALSE,TRUE,,,,,TRUE,TRUE,2,40,TRUE,FALSE,TRUE
+B09BWPB2QV::Does_it_feel_durable?,flag_copy,TRUE,FALSE,"Reviewers are split on durability (3 positive, 7 negative mentions across 6 reviews). One reviewer says: “Handle broke the first week.”",5,,,FALSE,1,1,0.545454545,TRUE,TRUE,2,21,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_it_sturdy_or_does_it,flag_copy,TRUE,FALSE,"Reviewers are split on stability (6 positive, 3 negative mentions across 5 reviews). One reviewer says: “The design is nice but if you need something sturdy, this is not it”",5,,,FALSE,1,1,0.6,TRUE,TRUE,2,30,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_the_material_good_qua,flag_copy,TRUE,FALSE,"Reviewers raise problems with material quality (0 positive, 2 negative mentions across 1 review). One reviewer says: “Quality is cheap as other reviewers have mentioned.”",1,,,FALSE,1,0.2,0.5,TRUE,TRUE,2,25,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_it_worth_the_price?,flag_copy,TRUE,FALSE,"Reviewers raise problems with value for money (1 positive, 7 negative mentions across 5 reviews). One reviewer says: “This hamper is incredibly overpriced.”",5,,,FALSE,1,1,0.5,TRUE,TRUE,2,23,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_it_comfortable_to_use,flag_copy,FALSE,TRUE,The reviews don't say enough about ease of use to answer that.,0,TRUE,FALSE,,,,,,,1,12,TRUE,TRUE,TRUE
+B09BWPB2QV::Is_it_noisy_when_running,flag_copy,FALSE,TRUE,The reviews don't say enough about how loud it is to answer that.,0,TRUE,FALSE,,,,,,,1,13,TRUE,TRUE,TRUE
+B09BWPB2QV::Does_it_match_the_descri,flag_copy,TRUE,TRUE,The reviews don't say enough about whether it matches the description to answer that.,0,,,TRUE,,0,0.833333333,,,1,14,TRUE,TRUE,TRUE
+B09BWPB2QV::Does_it_take_up_a_lot_of,flag_copy,TRUE,FALSE,1 review mention size without clearly saying whether it is good or bad. One reviewer says: “Much smaller than expected but does it's job.”,1,,,FALSE,1,0.2,0.8,TRUE,TRUE,2,24,TRUE,FALSE,TRUE
+B09BWPB2QV::Is_this_good_for_a_small,raw,FALSE,FALSE,"This product is suitable for a small kitchen as it offers compact dimensions and easy installation, making it ideal for smaller spaces.",0,FALSE,TRUE,,,,,,,1,22,TRUE,,
+B09BWPB2QV::Is_it_easy_to_clean?,raw,FALSE,FALSE,"It depends on the specific product. Some products like stainless steel cookware can be easily cleaned due to their non-stick surface, while others may require more frequent cleaning or special care instructions. It's always best to check the manufacturer's instructions for your particular product.",0,FALSE,TRUE,,,,,,,3,44,FALSE,,
+B09BWPB2QV::Does_it_feel_durable?,raw,TRUE,FALSE,"Yes, the product feels durable as it has been designed with robust materials and is built to withstand regular use and wear.",0,,,FALSE,,0,1,,,1,22,TRUE,,
+B09BWPB2QV::Is_it_sturdy_or_does_it,raw,TRUE,FALSE,"The product is likely sturdy, as it appears to be made of durable materials that can withstand regular use without showing signs of instability or deformation.",0,,,FALSE,,0,1,,,1,26,TRUE,,
+B09BWPB2QV::Is_the_material_good_qua,raw,TRUE,FALSE,"The material used for the kitchen appliance is of high quality, as evidenced by its durability and functionality.",0,,,FALSE,,0,1,,,1,18,TRUE,,
+B09BWPB2QV::Is_it_worth_the_price?,raw,TRUE,FALSE,"The cost of the home and kitchen product is reasonable for its intended use, but individual preferences may vary based on personal needs and budget constraints. It might be worth considering if you find additional features or functionality that could enhance your satisfaction or utility.",0,,,FALSE,,0,1,,,2,45,TRUE,,
+B09BWPB2QV::Is_it_comfortable_to_use,raw,FALSE,FALSE,"The comfort of using the home and kitchen product depends on individual preferences and usage habits. Some people find that the product is easy to use due to its design or ease of operation; others may prefer more advanced features or functionality. It ultimately comes down to personal preference and how well the product meets their needs for cooking, cleaning, or other household tasks.",0,FALSE,TRUE,,,,,,,3,64,FALSE,,
+B09BWPB2QV::Is_it_noisy_when_running,raw,FALSE,FALSE,"When shopping for a noise-cancelling speaker or other noise-reducing devices, it's important to consider the specific needs of your home and kitchen environment. If you're looking for a noise-cancelling speaker specifically designed for a kitchen, such as one with built-in noise reduction technology, it should be able to handle the high levels of noise generated by cooking appliances without significantly impacting your dining experience.",0,FALSE,TRUE,,,,,,,2,64,FALSE,,
+B09BWPB2QV::Does_it_match_the_descri,raw,TRUE,FALSE,"Yes, the product matches the description as it is described as a countertop sink with a stainless steel faucet and a glass top for easy cleaning.",0,,,FALSE,,0,1,,,1,26,TRUE,,
+B09BWPB2QV::Does_it_take_up_a_lot_of,raw,TRUE,FALSE,"Yes, the product you're referring to is likely a countertop sink or faucet, which can be quite large and occupy a significant amount of counter space.",0,,,FALSE,,0,1,,,1,26,TRUE,,
+B09BWPB2QV::Is_this_good_for_a_small,rag,FALSE,FALSE,"Based on the customer reviews provided, it seems that the product is generally considered good for a small kitchen. However, there are some minor criticisms:
+
+1. **Size**: While the product is described as ""small"" compared to other similar items, it still fits within the typical size range for a small kitchen.
+
+2. **Durability**: Some reviewers mention that the product may not be the most durable option, especially for larger children. However, this is outweighed by the convenience",0,FALSE,TRUE,,,,,,,6,77,FALSE,,
+B09BWPB2QV::Is_it_easy_to_clean?,rag,FALSE,FALSE,"Based on the customer reviews provided, it appears that the product is generally well-received and easy to clean. Here are some key points from the reviews:
+
+1. **Ease of Cleaning**: Most customers found the product easy to clean, with only one review stating ""It's not terribly small but it is a decent size for a small room.""
+
+2. **Durability**: Some customers mentioned that the product could potentially break easily due to its design, which is noted as a potential",0,FALSE,TRUE,,,,,FALSE,,4,79,FALSE,,
+B09BWPB2QV::Does_it_feel_durable?,rag,TRUE,FALSE,"Based on the customer reviews provided, I would say that the durability of this hamper varies depending on the reviewer's experience level and personal preferences:
+
+- **R1**: The reviewer found the hamper to be ""cute"" but noted that it was ""super cute."" However, they also mentioned that the handle ripped on their daughter's hands within a few months, which could be considered a drawback for someone who values durability.
+
+- **R2**: The reviewer states that the",0,,,FALSE,,0,0.545454545,,,2,76,FALSE,,
+B09BWPB2QV::Is_it_sturdy_or_does_it,rag,TRUE,FALSE,"Based on the customer reviews provided, here are some insights into the durability and stability of the product:
+
+### Review R1:
+- **Sturdy**: The reviewer states ""It's sturdy. This is adorable!!"" which indicates that they find the product to be strong and stable.
+- **Wobble**: While the review mentions that the side handles broke first usage, the overall tone suggests that the product is still considered sturdy enough for its intended purpose.
+
+### Review R2:
+-",0,,,FALSE,,0,0.6,FALSE,,4,76,FALSE,,
+B09BWPB2QV::Is_the_material_good_qua,rag,TRUE,FALSE,"Based on the customer reviews provided, the material of the product appears to be generally good quality. Most reviews indicate that the handles are sturdy and not easily torn apart. Some positive aspects include:
+
+- The reviewer states that the handles ""ripped off within a month"" or started to break after use, which suggests they were made of durable materials.
+- The handles themselves appear to be made of a material that is relatively soft and pliable, which could contribute to their longevity.
+-",0,,,FALSE,,0,0.5,FALSE,,5,84,FALSE,,
+B09BWPB2QV::Is_it_worth_the_price?,rag,TRUE,FALSE,"Based on the customer reviews provided, it seems that the reviewer who gave the lowest rating (R1) had the most positive experience with the product. They found it to be ""Save your money"" and ""Not worth the price,"" indicating they were satisfied with their purchase despite its flaws. 
+
+On the other hand, the highest-rated review (R6) was from someone who explicitly stated they did not like the product at all and recommended buying another item instead. This suggests that",0,,,FALSE,,0,0.5,FALSE,,4,79,FALSE,,
+B09BWPB2QV::Is_it_comfortable_to_use,rag,FALSE,FALSE,"Based on the customer reviews provided, it seems that the product has some issues with durability and functionality:
+
+- **R1**: The reviewer states it ""Not worth it"" after regular use, indicating poor quality or lack of longevity.
+- **R2**: While it is described as ""good,"" the reviewer mentions that it is too small for them, which could lead to frequent filling and potentially tearing due to its size.
+- **R3**: Despite praising the design, the reviewer",0,FALSE,TRUE,,,,,,,3,76,FALSE,,
+B09BWPB2QV::Is_it_noisy_when_running,rag,FALSE,FALSE,"Based on the customer reviews provided, it appears that the product is generally well-received by most shoppers. However, there are a few mixed opinions:
+
+- **R1**: Highly positive with multiple compliments and satisfaction with the product.
+- **R2**: Slightly negative due to a broken handle but still overall satisfied.
+- **R3**: Satisfied with the product but disappointed with its durability.
+- **R4**: Highly positive with high praise for the product's effectiveness in",0,FALSE,TRUE,,,,,,,5,72,FALSE,,
+B09BWPB2QV::Does_it_match_the_descri,rag,TRUE,FALSE,"Based on the customer reviews provided, it seems that the product described matches the actual product. The reviewer who gave the highest rating (5 stars out of 5) states that they ""Love it perfect match with all the Minnie Mouse decorations that I have purchased"" and that they received a replacement due to damage from their child. However, there are some minor criticisms:
+
+- The product is not specifically mentioned as matching the description or being exactly like the pictures and descriptions.
+- There",0,,,FALSE,,0,0.833333333,FALSE,,4,84,FALSE,,
+B09BWPB2QV::Does_it_take_up_a_lot_of,rag,TRUE,FALSE,"Based on the customer reviews provided, it seems that the Hamper is generally well-received. The reviewer who gave it five stars (R4) found it to be ""Love this hamper for my sons bedroom"" and fits his son's needs perfectly. They also mention that it helps them organize their laundry efficiently. 
+
+However, there are some negative points mentioned:
+
+- The Hamper is described as ""Flimsy"" and ""Breaks"", which could be seen as",0,,,FALSE,,0,0.8,FALSE,,4,71,FALSE,,
+B09BWPB2QV::Is_this_good_for_a_small,constrained,FALSE,TRUE,The reviews don't say enough about size to answer that.,0,TRUE,FALSE,,,,,,,1,10,TRUE,,
+B09BWPB2QV::Is_it_easy_to_clean?,constrained,FALSE,TRUE,The reviews don't say enough about how easy it is to clean to answer that.,0,TRUE,FALSE,,,,,,,1,15,TRUE,,
+B09BWPB2QV::Does_it_feel_durable?,constrained,TRUE,TRUE,The reviews don't say enough about durability to answer that.,0,,,TRUE,,0,0.545454545,,,1,10,TRUE,,
+B09BWPB2QV::Is_it_sturdy_or_does_it,constrained,TRUE,TRUE,The reviews don't say enough about stability to answer that.,0,,,TRUE,,0,0.6,,,1,10,TRUE,,
+B09BWPB2QV::Is_the_material_good_qua,constrained,TRUE,TRUE,The reviews don't say enough about material quality to answer that.,0,,,TRUE,,0,0.5,,,1,11,TRUE,,
+B09BWPB2QV::Is_it_worth_the_price?,constrained,TRUE,TRUE,The reviews don't say enough about value for money to answer that.,0,,,TRUE,,0,0.5,,,1,12,TRUE,,
+B09BWPB2QV::Is_it_comfortable_to_use,constrained,FALSE,TRUE,The reviews don't say enough about ease of use to answer that.,0,TRUE,FALSE,,,,,,,1,12,TRUE,,
+B09BWPB2QV::Is_it_noisy_when_running,constrained,FALSE,TRUE,The reviews don't say enough about how loud it is to answer that.,0,TRUE,FALSE,,,,,,,1,13,TRUE,,
+B09BWPB2QV::Does_it_match_the_descri,constrained,TRUE,TRUE,The reviews don't say enough about whether it matches the description to answer that.,0,,,TRUE,,0,0.833333333,,,1,14,TRUE,,
+B09BWPB2QV::Does_it_take_up_a_lot_of,constrained,TRUE,TRUE,The reviews don't say enough about size to answer that.,0,,,TRUE,,0,0.8,,,1,10,TRUE,,
